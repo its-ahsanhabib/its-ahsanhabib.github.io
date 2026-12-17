@@ -190,6 +190,19 @@ function renderHomeFeatured() {
 	});
 }
 
+// Home: pill links for the free web tools (projects in the "Tools" category)
+function renderHomeTools() {
+	var $pills = $('#home-tools');
+	if (!$pills.length) return;
+	getProjects().done(function (projects) {
+		var tools = $.grep(projects, function (p) { return $.inArray('Tools', p.categories || []) !== -1; });
+		if (!tools.length) { $pills.closest('.hv-tools').hide(); return; }
+		$pills.html($.map(tools, function (p) {
+			return '<a class="hv-pill" href="#/portfolio/' + escapeHtml(p.id) + '" title="' + escapeHtml(p.summary || p.title) + '">' + escapeHtml(p.title) + '</a>';
+		}).join(''));
+	});
+}
+
 // ==============================
 // BLOG / WRITING (data-driven from blog.json)
 // ------------------------------
@@ -295,6 +308,7 @@ function getPostHtml(url) {
 $(document).ready(function () {
 	loadPortfolioItems();
 	renderHomeFeatured();
+	renderHomeTools();
 	renderAllBlogLists();
 	$(document).on('click', '.blog-more', function (e) { e.preventDefault(); renderBlogList($(this).data('category'), false); });
 });
