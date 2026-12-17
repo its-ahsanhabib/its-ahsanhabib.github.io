@@ -1992,5 +1992,227 @@
         "html": "<p>I love this thing, i will make those colar tranision with music node i play in my room.</p>"
       }
     ]
+  },
+  {
+    "id": "stm32-web-flasher",
+    "title": "STM32 Web Flasher",
+    "summary": "Program STM32 microcontrollers from a web page on Windows and Linux, with nothing to install.",
+    "year": 2026,
+    "featured": false,
+    "categories": [
+      "Tools",
+      "Embedded_System",
+      "Electronics"
+    ],
+    "cover": "portfolio/images/stm32-web-flasher/stm32-program.png",
+    "meta": {
+      "Type": "Free web tool",
+      "Stack": "TypeScript, React, Web Serial, WebUSB",
+      "Co-worker": "Claude (Anthropic)"
+    },
+    "links": [
+      {
+        "label": "Open the tool",
+        "url": "https://itsahsan.me/STM32WebFlasher/"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/its-ahsanhabib/STM32WebFlasher"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "src": "portfolio/images/stm32-web-flasher/stm32-program.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/stm32-web-flasher/stm32-done.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/stm32-web-flasher/stm32-swo.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/stm32-web-flasher/stm32-serial.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/stm32-web-flasher/stm32-fault.png"
+      },
+      {
+        "type": "heading",
+        "text": "ABOUT THE TOOL"
+      },
+      {
+        "type": "text",
+        "html": "<p>Identify, read, erase, program, verify and reset STM32 chips over ST-LINK (V2, V2-1, V3) using WebUSB/SWD, the UART bootloader (AN3155) or USB DFU (AN3156). It also has a live SWO/ITM trace console, a serial monitor with filters, plotting and a HardFault decoder, and a built-in simulator so anyone can try it without hardware. Accepts Intel HEX, S-record, ELF and raw BIN files. Installable and works offline.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "MADE FOR"
+      },
+      {
+        "type": "text",
+        "html": "<p>My own bench work: pushing firmware to STM32 boards from any computer without installing CubeProgrammer or drivers. It is a free tool and open for everyone to use.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "CO-WORKER"
+      },
+      {
+        "type": "text",
+        "html": "<p>Claude (AI by Anthropic) worked on this project with me as a co-worker: writing code, tests and documentation while I directed, tested and decided what to build.</p>"
+      },
+      {
+        "type": "text",
+        "html": "<p>Works in Chrome or Edge (Web Serial / WebUSB).</p>"
+      }
+    ]
+  },
+  {
+    "id": "esp32-web-flasher",
+    "title": "ESP32 Web Flasher",
+    "summary": "Program and monitor ESP32-family chips from the browser, with nothing to install.",
+    "year": 2026,
+    "featured": false,
+    "categories": [
+      "Tools",
+      "Embedded_System",
+      "Electronics"
+    ],
+    "cover": "portfolio/images/esp32-web-flasher/esp32-home.png",
+    "meta": {
+      "Type": "Free web tool",
+      "Stack": "TypeScript, React, Web Serial",
+      "Co-worker": "Claude (Anthropic)"
+    },
+    "links": [
+      {
+        "label": "Open the tool",
+        "url": "https://itsahsan.me/ESP32WebFlasher/"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/its-ahsanhabib/ESP32WebFlasher"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "src": "portfolio/images/esp32-web-flasher/esp32-home.png"
+      },
+      {
+        "type": "heading",
+        "text": "ABOUT THE TOOL"
+      },
+      {
+        "type": "text",
+        "html": "<p>Talks to the ESP32 ROM serial bootloader through Web Serial: connect and identify, flasher stub, read flash with MD5 check, partition table and active OTA slot, compressed writes with verify, erase by partition, ESP-IDF build import, eFuse summary, and a serial monitor with a crash decoder. Early development: connect, identify and flash read are tested on a real ESP32; writing is so far tested in the simulator only.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "MADE FOR"
+      },
+      {
+        "type": "text",
+        "html": "<p>My own ESP32 projects: upload firmware and watch the serial monitor without setting up a toolchain. It is a free tool and open for everyone to use, and still growing.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "CO-WORKER"
+      },
+      {
+        "type": "text",
+        "html": "<p>Claude (AI by Anthropic) worked on this project with me as a co-worker: writing code, tests and documentation while I directed, tested and decided what to build.</p>"
+      },
+      {
+        "type": "text",
+        "html": "<p>Works in Chrome or Edge (Web Serial / WebUSB).</p>"
+      }
+    ]
+  },
+  {
+    "id": "rs485-toolkit",
+    "title": "RS485 Toolkit",
+    "summary": "Test RS485 devices and protocols from a web page: Modbus, DNP3, BACnet, PROFIBUS DP and DMX512.",
+    "year": 2026,
+    "featured": false,
+    "categories": [
+      "Tools",
+      "Embedded_System",
+      "Electronics"
+    ],
+    "cover": "portfolio/images/rs485-toolkit/rs485-builder.png",
+    "meta": {
+      "Type": "Free web tool",
+      "Stack": "TypeScript, Web Serial, IndexedDB",
+      "Co-worker": "Claude (Anthropic)"
+    },
+    "links": [
+      {
+        "label": "Open the tool",
+        "url": "https://itsahsan.me/RS485/"
+      },
+      {
+        "label": "Source on GitHub",
+        "url": "https://github.com/its-ahsanhabib/RS485"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "src": "portfolio/images/rs485-toolkit/rs485-builder.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/rs485-toolkit/rs485-poller.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/rs485-toolkit/rs485-sniffer.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/rs485-toolkit/rs485-plot-dark.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/rs485-toolkit/rs485-dnp3.png"
+      },
+      {
+        "type": "image",
+        "src": "portfolio/images/rs485-toolkit/rs485-simulator.png"
+      },
+      {
+        "type": "heading",
+        "text": "ABOUT THE TOOL"
+      },
+      {
+        "type": "text",
+        "html": "<p>Build and send frames, poll large register ranges, passively sniff and decode a bus, plot values live, and answer as a simulated slave. It also has a JSON library with share-by-link, a command palette, light/dark themes, and demo ports to try it without hardware. Runs entirely in the browser through the Web Serial API: no server, no install, no account. Works offline after the first visit.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "MADE FOR"
+      },
+      {
+        "type": "text",
+        "html": "<p>My own industrial and metering work: quickly poll and debug RS485 and Modbus devices with just a USB-RS485 adapter. It is a free tool and open for everyone to use.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "CO-WORKER"
+      },
+      {
+        "type": "text",
+        "html": "<p>Claude (AI by Anthropic) worked on this project with me as a co-worker: writing code, tests and documentation while I directed, tested and decided what to build.</p>"
+      },
+      {
+        "type": "text",
+        "html": "<p>Works in Chrome or Edge (Web Serial / WebUSB).</p>"
+      }
+    ]
   }
 ]
